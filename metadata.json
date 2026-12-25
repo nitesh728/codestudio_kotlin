@@ -1,0 +1,6 @@
+{
+  "name": "Code Studio",
+  "description": "Tablet code editor for Android and Flutter projects with syntax highlighting, GitHub sync, terminal, and JKS keystore generation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
